@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SANJIDA SETU FASHION — Dubai Luxury Abaya Collection</title>
+<meta name="description" content="SANJIDA SETU FASHION — Dubai Luxury Abaya Collection. Classic, open, kimono, embroidered and butterfly abayas, and abaya sets. Cash on Delivery.">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0a'/%3E%3Ctext x='16' y='22' font-size='15' text-anchor='middle' fill='%23d4b97a' font-family='Georgia'%3ESS%3C/text%3E%3C/svg%3E">
+<!-- Free Google Fonts (optional). If offline, the site falls back to Georgia / system fonts. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+/* =====================================================================
+   THEME COLORS — change these to restyle the whole site
+   ===================================================================== */
+:root{
+  --bg:#0a0a0a; --bg2:#100f0d; --card:#14120f;
+  --gold:#d4b97a; --gold2:#b8975a; --gold3:#f1e2b8;
+  --text:#efe6d2; --muted:#a69c86; --line:rgba(212,185,122,.22);
+  --serif:"Cormorant Garamond","Playfair Display",Georgia,serif;
+  --sans:"Jost","Helvetica Neue",Arial,sans-serif;
+  --radius:4px; --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-weight:300;line-height:1.65;font-size:16px;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+[hidden]{display:none!important}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:500;line-height:1.15;letter-spacing:.01em}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+section{padding:4.5rem 0;scroll-margin-top:70px}
+.muted{color:var(--muted)}
+.eyebrow{font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+.sec-head{text-align:center;margin-bottom:2.5rem}
+.sec-head h2{font-size:clamp(2rem,6vw,3rem);margin-top:.5rem;color:var(--gold3)}
+.sec-head p{color:var(--muted);max-width:560px;margin:.8rem auto 0}
+.orn{display:flex;align-items:center;justify-content:center;gap:.8rem;margin-top:1rem;color:var(--gold)}
+.orn::before,.orn::after{content:"";width:60px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.orn::after{transform:scaleX(-1)}
+.orn i{width:6px;height:6px;border:1px solid var(--gold);transform:rotate(45deg)}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.9rem 1.8rem;border-radius:var(--radius);
+  background:linear-gradient(135deg,var(--gold3),var(--gold) 45%,var(--gold2));color:#15110a;font-weight:500;letter-spacing:.16em;
+  text-transform:uppercase;font-size:.74rem;transition:transform .2s,box-shadow .2s,filter .2s;border:1px solid transparent}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(212,185,122,.22);filter:brightness(1.05)}
+.btn.ghost{background:transparent;color:var(--gold);border-color:var(--gold)}
+.btn.ghost:hover{background:rgba(212,185,122,.1)}
+.btn.small{padding:.65rem 1rem;font-size:.68rem;width:100%}
+.btn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid var(--gold3);outline-offset:2px}
+.icon-btn{width:42px;height:42px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--line);color:var(--gold);position:relative;font-size:1.2rem;transition:.2s}
+.icon-btn:hover{background:rgba(212,185,122,.1)}
+
+/* Header */
+.topbar{background:linear-gradient(90deg,#15110a,#241c0e,#15110a);text-align:center;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);padding:.5rem 1rem;border-bottom:1px solid var(--line)}
+header.site{position:sticky;top:0;z-index:50;background:rgba(10,10,10,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:1rem}
+.logo{display:flex;align-items:center;gap:.7rem}
+.logo-mark{width:40px;height:40px;border:1px solid var(--gold);display:grid;place-items:center;font-family:var(--serif);color:var(--gold);font-size:1.1rem;transform:rotate(45deg);flex:none}
+.logo-mark span{transform:rotate(-45deg);letter-spacing:.05em}
+.logo-text{font-family:var(--serif);line-height:1.05}
+.logo-text b{display:block;font-weight:600;font-size:1.05rem;letter-spacing:.2em;color:var(--gold3)}
+.logo-text small{font-family:var(--sans);font-size:.55rem;letter-spacing:.38em;color:var(--gold);text-transform:uppercase}
+nav.links{display:flex;gap:1.8rem;align-items:center}
+nav.links a{font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--text);position:relative;padding:.3rem 0}
+nav.links a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--gold);transition:width .25s}
+nav.links a:hover::after{width:100%}
+.nav-actions{display:flex;gap:.6rem;align-items:center}
+.cart-count{position:absolute;top:-4px;right:-4px;min-width:19px;height:19px;border-radius:10px;background:var(--gold);color:#111;font-size:.68rem;font-weight:500;display:grid;place-items:center;padding:0 4px}
+.menu-btn{display:none}
+@media(max-width:860px){
+  .menu-btn{display:grid}
+  nav.links{position:absolute;left:0;right:0;top:100%;background:rgba(10,10,10,.97);flex-direction:column;gap:0;border-bottom:1px solid var(--line);max-height:0;overflow:hidden;transition:max-height .3s}
+  nav.links.open{max-height:420px}
+  nav.links a{width:100%;text-align:center;padding:1rem}
+  .logo-text small{display:none}
+}
+
+/* Hero */
+.hero{padding:0;position:relative;overflow:hidden;background:
+  radial-gradient(900px 500px at 85% 20%,rgba(212,185,122,.16),transparent 60%),
+  radial-gradient(700px 500px at 0% 100%,rgba(184,151,90,.10),transparent 60%),var(--bg)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;min-height:calc(100vh - 110px);padding:3rem 0}
+.hero h1{font-size:clamp(2.6rem,8vw,5.2rem);color:var(--gold3);margin:1rem 0}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero p{max-width:480px;color:var(--muted);margin-bottom:2rem;font-size:1.05rem}
+.hero-btns{display:flex;gap:.9rem;flex-wrap:wrap}
+.arch{position:relative;width:min(100%,400px);margin-inline:auto;aspect-ratio:4/5.2;border-radius:220px 220px 6px 6px;border:1px solid var(--gold);padding:12px}
+.arch::before{content:"";position:absolute;inset:-14px;border-radius:236px 236px 10px 10px;border:1px solid var(--line)}
+.arch-in{width:100%;height:100%;border-radius:210px 210px 2px 2px;overflow:hidden;background:radial-gradient(circle at 50% 30%,#3a2f18,#17130c 70%);display:grid;place-items:center}
+.arch-in img{width:100%;height:100%;object-fit:cover}
+.arch-in svg{width:84%;height:auto}
+.hero-note{position:absolute;bottom:-1.4rem;left:50%;transform:translateX(-50%);background:var(--bg);padding:.3rem 1rem;font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);white-space:nowrap}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr;text-align:center;min-height:0;padding:2.5rem 0 3.5rem}.hero p{margin-inline:auto}.hero-btns{justify-content:center}.arch{width:min(78%,320px)}}
+.strip{border-block:1px solid var(--line);background:var(--bg2);padding:1.1rem 0}
+.strip .wrap{display:flex;justify-content:space-around;gap:1rem 2rem;flex-wrap:wrap;text-align:center;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+
+/* Collections */
+.cat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+@media(max-width:860px){.cat-grid{grid-template-columns:repeat(2,1fr)}}
+.cat-tile{position:relative;aspect-ratio:4/5;border:1px solid var(--line);overflow:hidden;background:radial-gradient(circle at 50% 35%,#2e2515,#120f0a 75%);display:flex;align-items:flex-end;text-align:left;transition:border-color .3s,transform .3s}
+.cat-tile:hover{border-color:var(--gold);transform:translateY(-3px)}
+.cat-tile svg{position:absolute;inset:6% 12% 22%;width:76%;height:auto;transition:transform .5s}
+.cat-tile:hover svg{transform:scale(1.05)}
+.cat-tile span{position:relative;width:100%;padding:2.2rem 1rem .9rem;background:linear-gradient(transparent,rgba(0,0,0,.88));font-family:var(--serif);font-size:1.25rem;color:var(--gold3)}
+.cat-tile span small{display:block;font-family:var(--sans);font-size:.62rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold)}
+
+/* Shop */
+.shop-bar{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:2rem}
+.chips{display:flex;gap:.5rem;overflow-x:auto;padding-bottom:.4rem;scrollbar-width:none;max-width:100%}
+.chips::-webkit-scrollbar{display:none}
+.chip{white-space:nowrap;padding:.5rem 1rem;border:1px solid var(--line);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);transition:.2s;border-radius:40px}
+.chip:hover{color:var(--gold);border-color:var(--gold)}
+.chip.active{background:var(--gold);color:#15110a;border-color:var(--gold)}
+select,input,textarea{font:inherit;color:var(--text);background:#0d0c0a;border:1px solid var(--line);padding:.75rem .9rem;border-radius:var(--radius);width:100%;font-weight:300}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--gold) 50%),linear-gradient(135deg,var(--gold) 50%,transparent 50%);background-position:calc(100% - 18px) 55%,calc(100% - 13px) 55%;background-size:5px 5px;background-repeat:no-repeat;padding-right:2rem}
+select option{background:#111}
+input:focus,select:focus,textarea:focus{border-color:var(--gold)}
+.sort{width:auto;min-width:190px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+@media(max-width:1020px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr);gap:.8rem}}
+.card{background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .3s,border-color .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px);border-color:rgba(212,185,122,.55);box-shadow:0 14px 34px rgba(0,0,0,.5)}
+.card-media{position:relative;aspect-ratio:4/5;display:grid;place-items:center;background:radial-gradient(circle at 50% 30%,#352a16,#14110b 75%);overflow:hidden;width:100%}
+.card-media svg{width:78%;height:auto;transition:transform .5s}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media svg,.card:hover .card-media img{transform:scale(1.05)}
+.tag{position:absolute;top:.6rem;left:.6rem;background:rgba(10,10,10,.8);border:1px solid var(--line);color:var(--gold);font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;padding:.25rem .55rem}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{font-size:1.2rem;color:var(--gold3)}
+.card-body p{font-size:.85rem;line-height:1.45;flex:1}
+.price-row{display:flex;gap:.6rem;align-items:baseline}
+.price{font-family:var(--serif);font-size:1.3rem;color:var(--gold);font-weight:600}
+.price-row s{color:var(--muted);font-size:.85rem}
+.dots{display:flex;gap:.35rem;margin-bottom:.3rem}
+.dots i{width:14px;height:14px;border-radius:50%;border:1px solid var(--gold2)}
+.demo-note{text-align:center;font-size:.8rem;color:var(--muted);margin-top:1.8rem}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:3rem 0}
+
+/* About */
+.about{background:var(--bg2);border-block:1px solid var(--line)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr;gap:2rem}}
+.about h2{font-size:clamp(2rem,6vw,3rem);color:var(--gold3);margin:.6rem 0 1rem}
+.about p{color:var(--muted);margin-bottom:1rem}
+.values{display:grid;gap:1rem}
+.value{border:1px solid var(--line);padding:1.3rem 1.4rem;background:var(--card)}
+.value h4{color:var(--gold);font-size:1.25rem;margin-bottom:.2rem}
+.value p{margin:0;font-size:.92rem}
+
+/* Policies */
+.acc{max-width:820px;margin-inline:auto;display:grid;gap:.8rem}
+details{border:1px solid var(--line);background:var(--card)}
+summary{list-style:none;cursor:pointer;padding:1.1rem 1.3rem;font-family:var(--serif);font-size:1.3rem;color:var(--gold3);display:flex;justify-content:space-between;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold);font-size:1.5rem;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details .acc-body{padding:0 1.3rem 1.2rem;color:var(--muted);font-size:.95rem}
+details ul{padding-left:1.2rem;display:grid;gap:.4rem;margin-top:.4rem}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:2.5rem}
+@media(max-width:860px){.contact-grid{grid-template-columns:1fr}}
+.info-list{display:grid;gap:1.2rem;list-style:none}
+.info-list li{border-left:1px solid var(--gold);padding-left:1rem}
+.info-list b{display:block;font-size:.68rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);font-weight:400}
+.form-grid{display:grid;gap:.9rem}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+@media(max-width:560px){.row2{grid-template-columns:1fr}}
+label.f{display:grid;gap:.35rem;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+label.f input,label.f select,label.f textarea{text-transform:none;letter-spacing:normal}
+textarea{min-height:110px;resize:vertical}
+.err{color:#e58a8a;font-size:.78rem;text-transform:none;letter-spacing:normal;min-height:0}
+
+/* Footer */
+footer{background:#070707;border-top:1px solid var(--line);padding:3.5rem 0 1.5rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+@media(max-width:760px){.foot-grid{grid-template-columns:1fr}}
+footer h4{color:var(--gold);font-size:1.15rem;margin-bottom:.8rem}
+footer ul{list-style:none;display:grid;gap:.4rem;color:var(--muted);font-size:.92rem}
+footer a:hover{color:var(--gold)}
+.socials{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem}
+.socials a{border:1px solid var(--line);padding:.4rem .9rem;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);border-radius:40px;transition:.2s}
+.socials a:hover{background:var(--gold);color:#111}
+.copy{border-top:1px solid var(--line);margin-top:2.5rem;padding-top:1.2rem;text-align:center;font-size:.76rem;color:var(--muted)}
+
+/* Overlays / modals */
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.72);z-index:90;opacity:0;pointer-events:none;transition:opacity .3s}
+.scrim.open{opacity:1;pointer-events:auto}
+.overlay{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:1rem;background:rgba(0,0,0,.78);overflow-y:auto}
+.overlay.open{display:flex}
+.modal{position:relative;background:var(--bg2);border:1px solid var(--gold2);width:min(100%,920px);max-height:94vh;overflow-y:auto;margin:auto;animation:pop .3s ease}
+@keyframes pop{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.modal .x{position:absolute;top:.6rem;right:.6rem;z-index:2;background:rgba(10,10,10,.85)}
+.pm{display:grid;grid-template-columns:1fr 1fr}
+@media(max-width:760px){.pm{grid-template-columns:1fr}}
+.pm-media{background:radial-gradient(circle at 50% 30%,#3a2f18,#14110b 75%);display:grid;place-items:center;min-height:280px;padding:1rem}
+.pm-media svg{width:78%;max-height:460px}
+.pm-media img{width:100%;height:100%;max-height:520px;object-fit:cover}
+.pm-info{padding:1.8rem 1.5rem;display:grid;gap:1rem;align-content:start}
+.pm-info h3{font-size:2rem;color:var(--gold3)}
+.pm-info .price{font-size:1.7rem}
+.opt-label{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem}
+.opt-label span{color:var(--text);letter-spacing:.08em;margin-left:.4rem}
+.sizes,.swatches{display:flex;flex-wrap:wrap;gap:.5rem}
+.size{min-width:48px;padding:.55rem .8rem;border:1px solid var(--line);font-size:.85rem;transition:.2s}
+.size:hover{border-color:var(--gold)}
+.size.sel{background:var(--gold);color:#111;border-color:var(--gold)}
+.sw{width:34px;height:34px;border-radius:50%;border:1px solid var(--gold2);position:relative;transition:.2s}
+.sw.sel{outline:2px solid var(--gold);outline-offset:3px}
+.details-list{list-style:none;display:grid;gap:.3rem;font-size:.9rem;color:var(--muted);border-top:1px solid var(--line);padding-top:.9rem}
+.details-list li::before{content:"◆";color:var(--gold);font-size:.55rem;margin-right:.6rem;vertical-align:middle}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line)}
+.qty button{width:36px;height:36px;font-size:1.1rem;color:var(--gold)}
+.qty button:hover{background:rgba(212,185,122,.1)}
+.qty span{min-width:34px;text-align:center}
+.add-row{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap}
+.add-row .btn{flex:1;min-width:160px}
+
+/* Cart drawer */
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(100%,420px);background:var(--bg2);border-left:1px solid var(--gold2);z-index:95;display:flex;flex-direction:column;transform:translateX(100%);visibility:hidden;transition:transform .3s,visibility .3s}
+.drawer.open{transform:none;visibility:visible}
+.drawer-head{display:flex;justify-content:space-between;align-items:center;padding:1.1rem 1.3rem;border-bottom:1px solid var(--line)}
+.drawer-head h3{font-size:1.6rem;color:var(--gold3)}
+.drawer-body{flex:1;overflow-y:auto;padding:1rem 1.3rem}
+.drawer-foot{padding:1.1rem 1.3rem;border-top:1px solid var(--line);display:grid;gap:.8rem}
+.line{display:grid;grid-template-columns:70px 1fr;gap:.9rem;padding:.9rem 0;border-bottom:1px solid var(--line)}
+.line-img{aspect-ratio:4/5;background:radial-gradient(circle at 50% 30%,#352a16,#14110b);display:grid;place-items:center;overflow:hidden}
+.line-img svg{width:80%}.line-img img{width:100%;height:100%;object-fit:cover}
+.line h4{font-size:1.05rem;color:var(--gold3)}
+.line small{color:var(--muted);display:block}
+.line-actions{display:flex;justify-content:space-between;align-items:center;margin-top:.5rem}
+.line-actions .qty button{width:30px;height:30px}
+.rm{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-decoration:underline}
+.rm:hover{color:#e58a8a}
+.tot{display:flex;justify-content:space-between;font-size:.95rem}
+.tot.grand{font-family:var(--serif);font-size:1.5rem;color:var(--gold)}
+.cart-empty{text-align:center;color:var(--muted);padding:3rem 0}
+
+/* Checkout */
+.co{display:grid;grid-template-columns:1.2fr 1fr;gap:0}
+@media(max-width:820px){.co{grid-template-columns:1fr}}
+.co-form{padding:1.8rem 1.5rem}
+.co-sum{padding:1.8rem 1.5rem;background:#0b0a08;border-left:1px solid var(--line)}
+@media(max-width:820px){.co-sum{border-left:0;border-top:1px solid var(--line)}}
+.co h3{font-size:1.8rem;color:var(--gold3);margin-bottom:1rem}
+.co-row{border:1px solid var(--line);padding:.8rem;display:grid;gap:.6rem;background:var(--card)}
+.co-row strong{color:var(--gold3);font-weight:500}
+.co-row small{display:block;color:var(--muted)}
+.pay{display:flex;gap:.7rem;align-items:center;border:1px solid var(--gold);padding:.9rem 1rem;background:rgba(212,185,122,.07)}
+.pay input{width:auto;accent-color:#d4b97a}
+.notice{border:1px solid var(--gold2);background:rgba(212,185,122,.08);padding:.85rem 1rem;font-size:.85rem;color:var(--gold3)}
+.result{padding:2rem 1.5rem;display:grid;gap:1rem}
+.result h3{font-size:2rem;color:var(--gold3)}
+.result pre{white-space:pre-wrap;word-break:break-word;font-family:var(--sans);font-size:.88rem;background:#0b0a08;border:1px solid var(--line);padding:1rem;max-height:300px;overflow:auto}
+.btn-row{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn-row .btn{flex:1;min-width:150px}
+
+/* Toast + reveal */
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,30px);background:var(--gold);color:#15110a;padding:.7rem 1.3rem;font-size:.82rem;letter-spacing:.06em;z-index:200;opacity:0;pointer-events:none;transition:.3s;border-radius:var(--radius);max-width:90vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">Dubai Luxury Abaya Collection · Cash on Delivery</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="#home" class="logo" aria-label="SANJIDA SETU FASHION — home">
+      <!-- LOGO: replace this block with <img src="logo.png" alt="..."> if you have a logo file -->
+      <div class="logo-mark"><span>SS</span></div>
+      <div class="logo-text"><b>SANJIDA SETU</b><small>Fashion</small></div>
+    </a>
+    <nav class="links" id="navLinks" aria-label="Main">
+      <a href="#collections">Collections</a>
+      <a href="#shop">Shop</a>
+      <a href="#about">About</a>
+      <a href="#policies">Shipping &amp; Returns</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="cartBtn" aria-label="Open cart">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 8h14l-1.2 12H6.2L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="home">
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Dubai Luxury Abaya Collection</span>
+        <h1>Modest <em>elegance,</em><br>woven in gold.</h1>
+        <p>Discover refined abayas, kimonos and sets designed for graceful everyday wear and special occasions. Choose your size and colour, and pay on delivery.</p>
+        <div class="hero-btns">
+          <a href="#shop" class="btn">Shop the Collection</a>
+          <a href="#collections" class="btn ghost">Browse Categories</a>
+        </div>
+      </div>
+      <div class="arch" aria-hidden="true">
+        <div class="arch-in" id="heroArt"></div>
+        <span class="hero-note">Sanjida Setu Fashion</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip"><div class="wrap">
+    <span>◆ Cash on Delivery</span><span>◆ Choose size &amp; colour</span><span>◆ Easy order form</span><span>◆ Premium modest wear</span>
+  </div></div>
+
+  <!-- ===================== COLLECTIONS ===================== -->
+  <section id="collections">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Collections</span>
+        <h2>Shop by Category</h2>
+        <div class="orn"><i></i></div>
+      </div>
+      <div class="cat-grid" id="catGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===================== SHOP ===================== -->
+  <section id="shop" style="padding-top:1rem">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">The Boutique</span>
+        <h2>Our Abayas</h2>
+        <p>Select a piece to choose your size and colour.</p>
+        <div class="orn"><i></i></div>
+      </div>
+      <div class="shop-bar">
+        <div class="chips" id="chips" role="tablist" aria-label="Filter by category"></div>
+        <select class="sort" id="sort" aria-label="Sort products">
+          <option value="featured">Sort: Featured</option>
+          <option value="low">Price: Low to High</option>
+          <option value="high">Price: High to Low</option>
+          <option value="name">Name: A – Z</option>
+        </select>
+      </div>
+      <div class="grid" id="grid"></div>
+      <p class="demo-note">Product images shown are illustrations. Replace them with your own photography (see the PRODUCTS section in the code).</p>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about" class="about">
+    <div class="wrap about-grid">
+      <div class="reveal">
+        <span class="eyebrow">About Us</span>
+        <h2>The House of Sanjida Setu</h2>
+        <!-- EDIT: replace the About text below with your real brand story. -->
+        <p>SANJIDA SETU FASHION presents a Dubai-inspired abaya collection that blends modest silhouettes with luxurious detail — from timeless classics to embroidered statement pieces.</p>
+        <p>Our focus is simple: elegant designs, comfortable wear and a smooth ordering experience, with Cash on Delivery for your convenience.</p>
+        <a href="#contact" class="btn ghost">Get in Touch</a>
+      </div>
+      <div class="values reveal">
+        <div class="value"><h4>Modest Elegance</h4><p>Clean lines and graceful drape, designed to feel refined for every occasion.</p></div>
+        <div class="value"><h4>Considered Details</h4><p>Gold-toned trims, embroidery and thoughtful finishing across the range.</p></div>
+        <div class="value"><h4>Personal Service</h4><p>Reach us by phone or message for sizing help and order questions.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SHIPPING & RETURNS ===================== -->
+  <section id="policies">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Policies</span>
+        <h2>Shipping &amp; Returns</h2>
+        <p>Sample policy text — edit it to match your real terms before going live.</p>
+        <div class="orn"><i></i></div>
+      </div>
+      <div class="acc reveal">
+        <details open>
+          <summary>Shipping &amp; Delivery</summary>
+          <div class="acc-body">
+            <ul>
+              <li>Delivery charge: <span data-bind="shipInside"></span> inside Dhaka, <span data-bind="shipOutside"></span> outside Dhaka.</li>
+              <li data-bind-free></li>
+              <li>Estimated delivery time: <span data-bind="deliveryTime"></span></li>
+              <li>Our team may contact you by phone to confirm your order and address before dispatch.</li>
+            </ul>
+          </div>
+        </details>
+        <details>
+          <summary>Cash on Delivery</summary>
+          <div class="acc-body">Pay in cash when your parcel arrives. Please keep the exact amount ready and check the parcel in the presence of the delivery person.</div>
+        </details>
+        <details>
+          <summary>Returns &amp; Exchanges</summary>
+          <div class="acc-body">
+            <ul>
+              <li>Report any issue within <span data-bind="returnDays"></span> day(s) of receiving your order.</li>
+              <li>Items must be unworn, unwashed and in original condition.</li>
+              <li>If you received a wrong or damaged item, contact us with photos so we can help.</li>
+              <li>Return shipping costs and refund method are decided by the store's final policy.</li>
+            </ul>
+          </div>
+        </details>
+        <details>
+          <summary>Size &amp; Care</summary>
+          <div class="acc-body">Sizes shown are abaya lengths in inches (sample values). Please measure yourself before ordering, and contact us if you need sizing help. Follow the care label on your garment.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section id="contact" class="about">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Contact</span>
+        <h2>We'd Love to Hear From You</h2>
+        <div class="orn"><i></i></div>
+      </div>
+      <div class="contact-grid">
+        <ul class="info-list reveal">
+          <li><b>Phone</b><a data-bind-href="tel" data-bind="phone"></a></li>
+          <li><b>WhatsApp</b><span data-bind="whatsappText"></span></li>
+          <li><b>Email</b><a data-bind-href="mail" data-bind="email"></a></li>
+          <li><b>Address</b><span data-bind="address"></span></li>
+          <li><b>Hours</b><span data-bind="hours"></span></li>
+        </ul>
+        <form class="form-grid reveal" id="contactForm" novalidate>
+          <div class="row2">
+            <label class="f">Name<input name="cname" required autocomplete="name"></label>
+            <label class="f">Phone / Email<input name="creach" required></label>
+          </div>
+          <label class="f">Message<textarea name="cmsg" required></textarea></label>
+          <p class="err" id="contactErr" role="alert"></p>
+          <button class="btn" type="submit">Send via Email App</button>
+          <p class="muted" style="font-size:.8rem">This opens your email app with the message pre-filled. Nothing is sent from this website itself.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="#home" class="logo" style="margin-bottom:1rem">
+          <div class="logo-mark"><span>SS</span></div>
+          <div class="logo-text"><b>SANJIDA SETU</b><small>Fashion</small></div>
+        </a>
+        <p class="muted" style="max-width:320px;font-size:.92rem">Dubai Luxury Abaya Collection. Modest elegance in black and gold.</p>
+        <div class="socials" id="socials"></div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#collections">Collections</a></li>
+          <li><a href="#shop">Shop</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#policies">Shipping &amp; Returns</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Customer Care</h4>
+        <ul>
+          <li>Cash on Delivery</li>
+          <li><span data-bind="phone"></span></li>
+          <li><span data-bind="email"></span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© <span id="year"></span> SANJIDA SETU FASHION. All rights reserved. · Demo storefront: the cart is saved only in this browser.</div>
+  </div>
+</footer>
+
+<!-- ===================== PRODUCT MODAL ===================== -->
+<div class="overlay" id="productModal" role="dialog" aria-modal="true" aria-label="Product details">
+  <div class="modal">
+    <button class="icon-btn x" data-close aria-label="Close">✕</button>
+    <div class="pm" id="pmBody"></div>
+  </div>
+</div>
+
+<!-- ===================== CART DRAWER ===================== -->
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Shopping cart" aria-hidden="true">
+  <div class="drawer-head"><h3>Your Cart</h3><button class="icon-btn" data-close-drawer aria-label="Close cart">✕</button></div>
+  <div class="drawer-body" id="cartItems"></div>
+  <div class="drawer-foot" id="cartFoot"></div>
+</aside>
+
+<!-- ===================== CHECKOUT MODAL ===================== -->
+<div class="overlay" id="checkoutModal" role="dialog" aria-modal="true" aria-label="Order form">
+  <div class="modal">
+    <button class="icon-btn x" data-close aria-label="Close">✕</button>
+    <div id="coBody"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* =====================================================================
+   1) SITE SETTINGS — EDIT YOUR CONTACT DETAILS HERE
+   Everything below is a PLACEHOLDER. Replace with your real details.
+   ===================================================================== */
+const CONFIG = {
+  currency: "৳",                         // BDT symbol shown before prices
+  phoneDisplay: "+880 1XXX-XXXXXX",      // EDIT: phone shown on the site
+  phoneTel: "+8801XXXXXXXXX",            // EDIT: same number, no spaces (used for tap-to-call)
+  whatsapp: "",                          // EDIT: digits only with country code, e.g. "8801XXXXXXXXX". Leave "" to disable WhatsApp button
+  email: "hello@example.com",            // EDIT: your email
+  address: "Your address here, City, Bangladesh", // EDIT
+  hours: "Edit your opening hours here", // EDIT
+  deliveryTime: "Edit your delivery time estimate", // EDIT (shown in Shipping policy)
+  returnDays: 3,                         // EDIT: return/exchange report window in days
+  /* Delivery charges in BDT (SAMPLE values — set your real charges).
+     freeAbove: order subtotal above which shipping is free. Use 0 to disable. */
+  shipping: { inside: 80, outside: 130, freeAbove: 0 },
+  /* Social media links — EDIT: replace "#" with your real page URLs */
+  social: { Facebook: "#", Instagram: "#", TikTok: "#", YouTube: "#" },
+  /* Optional hero photo (URL or file path like "images/hero.jpg"). Leave "" to use the illustration. */
+  heroImage: ""
+};
+
+/* =====================================================================
+   2) COLORS — name + hex. Used by products below.
+   ===================================================================== */
+const COLORS = {
+  black:    { name: "Black",     hex: "#141414" },
+  navy:     { name: "Navy",      hex: "#1c2a4a" },
+  charcoal: { name: "Charcoal",  hex: "#3b3b3f" },
+  olive:    { name: "Olive",     hex: "#4a5226" },
+  burgundy: { name: "Burgundy",  hex: "#5c1a2c" },
+  mocha:    { name: "Mocha",     hex: "#5d4736" },
+  champagne:{ name: "Champagne", hex: "#cdb88c" }
+};
+
+/* =====================================================================
+   3) CATEGORIES — key : label
+   ===================================================================== */
+const CATS = {
+  classic: "Classic Abaya",
+  open: "Open Abaya",
+  kimono: "Kimono",
+  embroidered: "Embroidered Abaya",
+  butterfly: "Butterfly Abaya",
+  sets: "Abaya Sets"
+};
+
+/* =====================================================================
+   4) PRODUCTS — EDIT / ADD / REMOVE YOUR PRODUCTS HERE
+   - id:      unique number
+   - cat:     one of the category keys above
+   - price:   price in BDT (SAMPLE prices — change them)
+   - old:     optional old price (shows struck-through); use 0 for none
+   - image:   path or URL of your product photo, e.g. "images/royal-black.jpg".
+              Leave "" to show the built-in illustration.
+   - sizes:   list of size labels (sample: abaya length in inches)
+   - colors:  list of color keys from COLORS above
+   - details: bullet points (SAMPLE text — replace with real fabric/length info)
+   ===================================================================== */
+const PRODUCTS = [
+  { id:1,  cat:"classic", name:"Royal Black Classic Abaya", price:4200, old:0, image:"",
+    short:"A timeless straight-cut abaya with a clean, elegant drape.",
+    sizes:["52","54","56","58","60"], colors:["black","navy","charcoal"],
+    details:["Fabric: edit here","Fit: relaxed, straight cut","Closure: edit here","Care: follow care label"] },
+  { id:2,  cat:"classic", name:"Midnight Satin Classic Abaya", price:4800, old:5300, image:"",
+    short:"Soft sheen finish with graceful flowing sleeves.",
+    sizes:["52","54","56","58","60"], colors:["black","burgundy","olive"],
+    details:["Fabric: edit here","Fit: relaxed","Sleeves: full length","Care: follow care label"] },
+
+  { id:3,  cat:"open", name:"Gold Trim Open Abaya", price:4600, old:0, image:"",
+    short:"Open-front style with fine gold-toned edge detail.",
+    sizes:["52","54","56","58","60"], colors:["black","mocha","navy"],
+    details:["Fabric: edit here","Style: open front","Trim: gold-toned edge","Care: follow care label"] },
+  { id:4,  cat:"open", name:"Flowy Crepe Open Abaya", price:5200, old:0, image:"",
+    short:"Light, flowing open abaya made for layering.",
+    sizes:["52","54","56","58","60"], colors:["black","charcoal","champagne"],
+    details:["Fabric: edit here","Style: open front","Length: edit here","Care: follow care label"] },
+
+  { id:5,  cat:"kimono", name:"Dubai Chiffon Kimono", price:3900, old:0, image:"",
+    short:"A light kimono layer with wide, airy sleeves.",
+    sizes:["Free","L","XL"], colors:["champagne","black","mocha"],
+    details:["Fabric: edit here","Style: kimono, wide sleeves","Length: edit here","Care: follow care label"] },
+  { id:6,  cat:"kimono", name:"Belted Kimono Abaya", price:4400, old:4800, image:"",
+    short:"Kimono silhouette with a defined waist belt.",
+    sizes:["Free","L","XL"], colors:["black","olive","burgundy"],
+    details:["Fabric: edit here","Includes: belt","Length: edit here","Care: follow care label"] },
+
+  { id:7,  cat:"embroidered", name:"Golden Floral Embroidered Abaya", price:6500, old:0, image:"",
+    short:"Delicate gold-toned floral embroidery along the front and cuffs.",
+    sizes:["52","54","56","58","60"], colors:["black","navy","burgundy"],
+    details:["Fabric: edit here","Detail: floral embroidery","Fit: relaxed","Care: dry clean / follow label"] },
+  { id:8,  cat:"embroidered", name:"Pearl Border Embroidered Abaya", price:7200, old:0, image:"",
+    short:"Statement border detailing for special occasions.",
+    sizes:["52","54","56","58","60"], colors:["black","charcoal","mocha"],
+    details:["Fabric: edit here","Detail: border embroidery","Fit: relaxed","Care: dry clean / follow label"] },
+
+  { id:9,  cat:"butterfly", name:"Classic Butterfly Abaya", price:4500, old:0, image:"",
+    short:"Wide batwing sleeves with a free, flowing shape.",
+    sizes:["Free","L","XL"], colors:["black","navy","olive"],
+    details:["Fabric: edit here","Style: butterfly / batwing sleeve","Length: edit here","Care: follow care label"] },
+  { id:10, cat:"butterfly", name:"Pleated Butterfly Abaya", price:4900, old:5400, image:"",
+    short:"Soft pleated detail with a relaxed butterfly cut.",
+    sizes:["Free","L","XL"], colors:["black","mocha","burgundy"],
+    details:["Fabric: edit here","Style: pleated butterfly","Length: edit here","Care: follow care label"] },
+
+  { id:11, cat:"sets", name:"Abaya & Scarf Set", price:5600, old:0, image:"",
+    short:"A coordinated abaya and scarf set.",
+    sizes:["52","54","56","58","60"], colors:["black","navy","champagne"],
+    details:["Includes: abaya + scarf","Fabric: edit here","Fit: relaxed","Care: follow care label"] },
+  { id:12, cat:"sets", name:"Three-Piece Abaya Set", price:8900, old:0, image:"",
+    short:"Abaya, inner dress and scarf in a matching set.",
+    sizes:["52","54","56","58","60"], colors:["black","charcoal","mocha"],
+    details:["Includes: abaya + inner + scarf (edit)","Fabric: edit here","Fit: relaxed","Care: follow care label"] }
+];
+
+/* =====================================================================
+   5) APP CODE — you normally don't need to edit below this line
+   ===================================================================== */
+const CART_KEY = "ssf_cart_v1";
+const $  = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt = n => CONFIG.currency + " " + Number(n).toLocaleString("en-US");
+const byId = id => PRODUCTS.find(p => p.id === Number(id));
+
+/* ---------- Illustration placeholders (SVG), used when a product has no image ---------- */
+function art(cat, hex, label) {
+  const g = "#d4b97a";
+  const sleeves = '<path d="M58 46L26 196 44 202 70 112Z"/><path d="M142 46L174 196 156 202 130 112Z"/>';
+  const body = '<path d="M86 34Q100 48 114 34L142 46 152 222H48L58 46Z"/>';
+  const folds = '<path d="M82 60L72 222M118 60L128 222M100 70V222" stroke="rgba(255,255,255,.08)" fill="none"/>';
+  let s = "";
+  switch (cat) {
+    case "open":
+      s = '<path d="M86 34L58 46 48 222H94L96 60Z"/><path d="M114 34L142 46 152 222H106L104 60Z"/>' + sleeves +
+          '<path d="M96 60L94 222H106L104 60Z" fill="#050505" stroke="none"/>' +
+          '<path d="M96 60L94 222M104 60L106 222" stroke="'+g+'" fill="none" stroke-width="1.6"/>'; break;
+    case "kimono":
+      s = body + '<path d="M58 46L6 150 34 178 66 96Z"/><path d="M142 46L194 150 166 178 134 96Z"/>' +
+          '<path d="M86 34L100 92 114 34" stroke="'+g+'" fill="none" stroke-width="1.6"/><rect x="62" y="104" width="76" height="6" fill="'+g+'" stroke="none"/>'; break;
+    case "embroidered": {
+      let d = ""; for (let i = 0; i < 9; i++) d += '<circle cx="'+(56+i*11)+'" cy="212" r="2.2" fill="'+g+'" stroke="none"/>';
+      [[78,90],[122,90],[70,140],[130,140],[100,115],[90,170],[110,170]].forEach(p => d += '<circle cx="'+p[0]+'" cy="'+p[1]+'" r="3" fill="'+g+'" opacity=".75" stroke="none"/>');
+      s = body + sleeves + '<path d="M49 204H151" stroke="'+g+'" fill="none"/>' + d; break; }
+    case "butterfly":
+      s = '<path d="M86 34Q100 48 114 34L134 46 138 222H62L66 46Z"/><path d="M66 46L4 120Q10 190 50 200 60 150 70 120Z"/><path d="M134 46L196 120Q190 190 150 200 140 150 130 120Z"/>'; break;
+    case "sets":
+      s = '<path d="M62 188H138L148 228H52Z" fill="rgba(212,185,122,.35)"/>' + body + sleeves +
+          '<path d="M86 34Q100 8 114 34Q100 46 86 34Z" fill="'+g+'" opacity=".85" stroke="none"/><rect x="62" y="104" width="76" height="4" fill="'+g+'" stroke="none"/>'; break;
+    default: s = body + sleeves + '<path d="M49 214H151" stroke="'+g+'" fill="none"/>';
+  }
+  return '<svg viewBox="0 0 200 250" role="img" aria-label="'+esc(label || CATS[cat] || "Abaya")+' illustration" preserveAspectRatio="xMidYMid meet">' +
+    '<g fill="'+hex+'" stroke="rgba(212,185,122,.45)" stroke-width="1" stroke-linejoin="round">'+s+'</g>'+folds+'</svg>';
+}
+function media(p, hex) {
+  if (p.image) return '<img src="'+esc(p.image)+'" alt="'+esc(p.name)+'" loading="lazy" data-cat="'+p.cat+'" data-hex="'+hex+'" data-name="'+esc(p.name)+'">';
+  return art(p.cat, hex, p.name);
+}
+// If a product photo fails to load, fall back to the illustration
+document.addEventListener("error", e => {
+  const t = e.target;
+  if (t.tagName === "IMG" && t.dataset && t.dataset.cat) {
+    const w = document.createElement("div"); w.innerHTML = art(t.dataset.cat, t.dataset.hex, t.dataset.name);
+    t.replaceWith(w.firstChild);
+  }
+}, true);
+
+/* ---------- Toast ---------- */
+let toastT;
+function toast(msg) { const t = $("#toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove("show"), 2200); }
+
+/* ---------- Overlay + drawer handling ---------- */
+function syncLock() { document.body.style.overflow = ($$(".overlay.open").length || $("#drawer").classList.contains("open")) ? "hidden" : ""; }
+function openOverlay(el) { el.classList.add("open"); syncLock(); const c = $("[data-close]", el); if (c) c.focus(); }
+function closeOverlay(el) { el.classList.remove("open"); syncLock(); }
+function openDrawer() { $("#drawer").classList.add("open"); $("#drawer").setAttribute("aria-hidden", "false"); $("#scrim").classList.add("open"); syncLock(); }
+function closeDrawer() { $("#drawer").classList.remove("open"); $("#drawer").setAttribute("aria-hidden", "true"); $("#scrim").classList.remove("open"); syncLock(); }
+document.addEventListener("keydown", e => { if (e.key === "Escape") { $$(".overlay.open").forEach(closeOverlay); closeDrawer(); } });
+$$(".overlay").forEach(o => o.addEventListener("click", e => { if (e.target === o || e.target.closest("[data-close]")) closeOverlay(o); }));
+$("#scrim").addEventListener("click", closeDrawer);
+$("[data-close-drawer]").addEventListener("click", closeDrawer);
+
+/* ---------- Cart (saved in localStorage — demo persistence only) ---------- */
+let cart = [];
+try { cart = JSON.parse(localStorage.getItem(CART_KEY)) || []; } catch (e) { cart = []; }
+cart = cart.filter(l => byId(l.id)).map(l => {
+  const p = byId(l.id);
+  return { id: p.id, size: p.sizes.includes(l.size) ? l.size : p.sizes[0], color: p.colors.includes(l.color) ? l.color : p.colors[0], qty: Math.max(1, Math.min(20, parseInt(l.qty) || 1)) };
+});
+function saveCart() { try { localStorage.setItem(CART_KEY, JSON.stringify(cart)); } catch (e) {} updateCount(); }
+function updateCount() { $("#cartCount").textContent = cart.reduce((a, l) => a + l.qty, 0); }
+function subtotal() { return cart.reduce((a, l) => a + byId(l.id).price * l.qty, 0); }
+function shippingFor(area, sub) {
+  const s = CONFIG.shipping;
+  if (s.freeAbove > 0 && sub >= s.freeAbove) return 0;
+  return area === "outside" ? s.outside : s.inside;
+}
+function addToCart(id, size, color, qty) {
+  const l = cart.find(x => x.id === id && x.size === size && x.color === color);
+  if (l) l.qty = Math.min(20, l.qty + qty); else cart.push({ id, size, color, qty });
+  saveCart(); renderCart();
+}
+function renderCart() {
+  const box = $("#cartItems"), foot = $("#cartFoot");
+  if (!cart.length) {
+    box.innerHTML = '<div class="cart-empty"><p style="font-family:var(--serif);font-size:1.5rem;color:var(--gold3)">Your cart is empty</p><p>Discover our collection and add your favourites.</p></div>';
+    foot.innerHTML = '<button class="btn" data-act="shop">Continue Shopping</button>';
+    return;
+  }
+  box.innerHTML = cart.map((l, i) => {
+    const p = byId(l.id), c = COLORS[l.color];
+    return '<div class="line"><div class="line-img">'+media(p, c.hex)+'</div><div><h4>'+esc(p.name)+'</h4>' +
+      '<small>Size: '+esc(l.size)+' · Colour: '+esc(c.name)+'</small><small>'+fmt(p.price)+'</small>' +
+      '<div class="line-actions"><div class="qty"><button data-q="-1" data-i="'+i+'" aria-label="Decrease quantity">−</button><span>'+l.qty+'</span><button data-q="1" data-i="'+i+'" aria-label="Increase quantity">+</button></div>' +
+      '<button class="rm" data-rm="'+i+'">Remove</button></div></div></div>';
+  }).join("");
+  foot.innerHTML = '<div class="tot grand"><span>Subtotal</span><span>'+fmt(subtotal())+'</span></div>' +
+    '<p class="muted" style="font-size:.8rem">Delivery charge is added at checkout. Payment: Cash on Delivery.</p>' +
+    '<button class="btn" data-act="checkout">Proceed to Order</button><button class="btn ghost" data-act="shop">Continue Shopping</button>';
+}
+$("#cartItems").addEventListener("click", e => {
+  const q = e.target.closest("[data-q]"), r = e.target.closest("[data-rm]");
+  if (q) { const l = cart[q.dataset.i]; l.qty += Number(q.dataset.q); if (l.qty < 1) cart.splice(q.dataset.i, 1); else l.qty = Math.min(20, l.qty); saveCart(); renderCart(); }
+  if (r) { cart.splice(r.dataset.rm, 1); saveCart(); renderCart(); }
+});
+$("#cartFoot").addEventListener("click", e => {
+  const a = e.target.closest("[data-act]"); if (!a) return;
+  if (a.dataset.act === "shop") { closeDrawer(); location.hash = "#shop"; }
+  if (a.dataset.act === "checkout") openCheckout();
+});
+$("#cartBtn").addEventListener("click", () => { renderCart(); openDrawer(); });
+
+/* ---------- Shop grid ---------- */
+let filterCat = "all", sortBy = "featured";
+function renderChips() {
+  const all = [["all", "All"], ...Object.entries(CATS)];
+  $("#chips").innerHTML = all.map(([k, v]) => '<button class="chip'+(k === filterCat ? " active" : "")+'" data-cat="'+k+'" role="tab" aria-selected="'+(k === filterCat)+'">'+esc(v)+'</button>').join("");
+}
+function renderGrid() {
+  let list = PRODUCTS.filter(p => filterCat === "all" || p.cat === filterCat);
+  if (sortBy === "low") list.sort((a, b) => a.price - b.price);
+  if (sortBy === "high") list.sort((a, b) => b.price - a.price);
+  if (sortBy === "name") list.sort((a, b) => a.name.localeCompare(b.name));
+  $("#grid").innerHTML = list.length ? list.map(p => {
+    const c0 = COLORS[p.colors[0]];
+    return '<article class="card"><button class="card-media" data-view="'+p.id+'" aria-label="View '+esc(p.name)+'">'+media(p, c0.hex)+'<span class="tag">'+esc(CATS[p.cat])+'</span></button>' +
+      '<div class="card-body"><h3>'+esc(p.name)+'</h3><p class="muted">'+esc(p.short)+'</p>' +
+      '<div class="price-row"><span class="price">'+fmt(p.price)+'</span>'+(p.old ? '<s>'+fmt(p.old)+'</s>' : "")+'</div>' +
+      '<div class="dots">'+p.colors.map(k => '<i style="background:'+COLORS[k].hex+'" title="'+COLORS[k].name+'"></i>').join("")+'</div>' +
+      '<button class="btn small" data-view="'+p.id+'">Select Options</button></div></article>';
+  }).join("") : '<p class="empty">No products in this category yet.</p>';
+}
+$("#chips").addEventListener("click", e => { const c = e.target.closest("[data-cat]"); if (!c) return; filterCat = c.dataset.cat; renderChips(); renderGrid(); });
+$("#sort").addEventListener("change", e => { sortBy = e.target.value; renderGrid(); });
+$("#grid").addEventListener("click", e => { const v = e.target.closest("[data-view]"); if (v) openProduct(v.dataset.view); });
+
+/* Category tiles */
+$("#catGrid").innerHTML = Object.entries(CATS).map(([k, v]) => {
+  const n = PRODUCTS.filter(p => p.cat === k).length;
+  return '<button class="cat-tile reveal" data-cat="'+k+'" aria-label="Shop '+esc(v)+'">'+art(k, "#141414", v)+'<span>'+esc(v)+'<small>'+n+' style'+(n === 1 ? "" : "s")+'</small></span></button>';
+}).join("");
+$("#catGrid").addEventListener("click", e => {
+  const c = e.target.closest("[data-cat]"); if (!c) return;
+  filterCat = c.dataset.cat; renderChips(); renderGrid(); $("#shop").scrollIntoView({ behavior: "smooth" });
+});
+
+/* ---------- Product modal ---------- */
+let cur = null;
+function openProduct(id) {
+  const p = byId(id); cur = { p, size: p.sizes[0], color: p.colors[0], qty: 1 };
+  drawProduct(); openOverlay($("#productModal"));
+}
+function drawProduct() {
+  const { p, size, color, qty } = cur, c = COLORS[color];
+  $("#pmBody").innerHTML =
+    '<div class="pm-media" id="pmMedia">'+media(p, c.hex)+'</div>' +
+    '<div class="pm-info"><span class="eyebrow">'+esc(CATS[p.cat])+'</span><h3>'+esc(p.name)+'</h3>' +
+    '<div class="price-row"><span class="price">'+fmt(p.price)+'</span>'+(p.old ? '<s>'+fmt(p.old)+'</s>' : "")+'</div>' +
+    '<p class="muted">'+esc(p.short)+'</p>' +
+    '<div><div class="opt-label">Size<span>'+esc(size)+'</span></div><div class="sizes">'+p.sizes.map(s => '<button class="size'+(s === size ? " sel" : "")+'" data-size="'+esc(s)+'">'+esc(s)+'</button>').join("")+'</div></div>' +
+    '<div><div class="opt-label">Colour<span>'+esc(c.name)+'</span></div><div class="swatches">'+p.colors.map(k => '<button class="sw'+(k === color ? " sel" : "")+'" data-color="'+k+'" style="background:'+COLORS[k].hex+'" aria-label="'+COLORS[k].name+'" title="'+COLORS[k].name+'"></button>').join("")+'</div></div>' +
+    '<ul class="details-list">'+p.details.map(d => '<li>'+esc(d)+'</li>').join("")+'</ul>' +
+    '<div class="add-row"><div class="qty"><button data-pq="-1" aria-label="Decrease">−</button><span>'+qty+'</span><button data-pq="1" aria-label="Increase">+</button></div><button class="btn" id="pmAdd">Add to Cart · '+fmt(p.price * qty)+'</button></div></div>';
+}
+$("#pmBody").addEventListener("click", e => {
+  const s = e.target.closest("[data-size]"), c = e.target.closest("[data-color]"), q = e.target.closest("[data-pq]");
+  if (s) { cur.size = s.dataset.size; drawProduct(); }
+  if (c) { cur.color = c.dataset.color; drawProduct(); }
+  if (q) { cur.qty = Math.max(1, Math.min(20, cur.qty + Number(q.dataset.pq))); drawProduct(); }
+  if (e.target.closest("#pmAdd")) {
+    addToCart(cur.p.id, cur.size, cur.color, cur.qty);
+    closeOverlay($("#productModal")); toast("Added to cart"); renderCart(); openDrawer();
+  }
+});
+
+/* ---------- Checkout (DEMO — nothing is submitted or stored on a server) ---------- */
+function openCheckout() {
+  if (!cart.length) return toast("Your cart is empty");
+  closeDrawer(); drawCheckout(); openOverlay($("#checkoutModal"));
+}
+function drawCheckout() {
+  const rows = cart.map((l, i) => {
+    const p = byId(l.id);
+    return '<div class="co-row"><div><strong>'+esc(p.name)+'</strong><small>'+l.qty+' × '+fmt(p.price)+'</small></div><div class="row2">' +
+      '<label class="f">Size<select data-i="'+i+'" data-f="size">'+p.sizes.map(s => '<option'+(s === l.size ? " selected" : "")+'>'+esc(s)+'</option>').join("")+'</select></label>' +
+      '<label class="f">Colour<select data-i="'+i+'" data-f="color">'+p.colors.map(k => '<option value="'+k+'"'+(k === l.color ? " selected" : "")+'>'+esc(COLORS[k].name)+'</option>').join("")+'</select></label></div></div>';
+  }).join("");
+  $("#coBody").innerHTML =
+    '<div class="co"><form class="co-form" id="orderForm" novalidate><h3>Your Order</h3><div class="form-grid">' +
+    '<div class="notice">Demo checkout: this website does not submit, send or securely store your order. After you continue, you will get an order summary you can send or copy yourself.</div>' +
+    '<label class="f">Full Name<input name="name" required autocomplete="name"><span class="err" data-err="name"></span></label>' +
+    '<label class="f">Phone Number<input name="phone" required inputmode="tel" autocomplete="tel" placeholder="01XXXXXXXXX"><span class="err" data-err="phone"></span></label>' +
+    '<label class="f">Delivery Area<select name="area" id="areaSel"><option value="inside">Inside Dhaka</option><option value="outside">Outside Dhaka</option></select></label>' +
+    '<label class="f">Full Address<textarea name="address" required autocomplete="street-address" placeholder="House, road, area, district"></textarea><span class="err" data-err="address"></span></label>' +
+    '<div><div class="opt-label">Size &amp; colour for each item</div><div class="form-grid" id="coRows">'+rows+'</div></div>' +
+    '<label class="f">Order Note (optional)<input name="note"></label>' +
+    '<div class="pay"><input type="radio" checked id="cod" name="pay" value="cod"><label for="cod"><strong style="color:var(--gold3);font-weight:500">Cash on Delivery</strong><br><span class="muted" style="font-size:.85rem">Pay in cash when your parcel arrives.</span></label></div>' +
+    '<button class="btn" type="submit">Review Order Summary</button></div></form>' +
+    '<div class="co-sum"><h3>Summary</h3><div id="coTotals"></div></div></div>';
+  drawTotals();
+}
+function drawTotals() {
+  const area = ($("#areaSel") || {}).value || "inside", sub = subtotal(), ship = shippingFor(area, sub);
+  $("#coTotals").innerHTML = cart.map(l => { const p = byId(l.id); return '<div class="tot" style="margin-bottom:.5rem"><span>'+esc(p.name)+' × '+l.qty+'</span><span>'+fmt(p.price * l.qty)+'</span></div>'; }).join("") +
+    '<hr style="border:0;border-top:1px solid var(--line);margin:.8rem 0">' +
+    '<div class="tot"><span>Subtotal</span><span>'+fmt(sub)+'</span></div>' +
+    '<div class="tot"><span>Delivery</span><span>'+(ship === 0 ? "Free" : fmt(ship))+'</span></div>' +
+    '<div class="tot grand" style="margin-top:.6rem"><span>Total (COD)</span><span>'+fmt(sub + ship)+'</span></div>';
+}
+$("#coBody").addEventListener("change", e => {
+  const t = e.target;
+  if (t.id === "areaSel") drawTotals();
+  if (t.dataset && t.dataset.f) { cart[t.dataset.i][t.dataset.f] = t.value; saveCart(); }
+});
+$("#coBody").addEventListener("submit", e => {
+  e.preventDefault();
+  const f = e.target, v = n => f.elements[n].value.trim();
+  const errs = {}; $$("[data-err]", f).forEach(x => x.textContent = "");
+  if (v("name").length < 2) errs.name = "Please enter your name.";
+  /* Bangladesh mobile format check — adjust the regex for other countries */
+  if (!/^(\+?88)?01[3-9]\d{8}$/.test(v("phone").replace(/[\s-]/g, ""))) errs.phone = "Enter a valid mobile number, e.g. 01XXXXXXXXX.";
+  if (v("address").length < 10) errs.address = "Please enter your full delivery address.";
+  Object.keys(errs).forEach(k => $('[data-err="'+k+'"]', f).textContent = errs[k]);
+  if (Object.keys(errs).length) { const first = $('[data-err]:not(:empty)', f); if (first) first.scrollIntoView({ block: "center", behavior: "smooth" }); return; }
+  const area = v("area"), sub = subtotal(), ship = shippingFor(area, sub);
+  const lines = cart.map(l => { const p = byId(l.id); return "- " + p.name + " | Size: " + l.size + " | Colour: " + COLORS[l.color].name + " | Qty: " + l.qty + " × " + fmt(p.price); }).join("\n");
+  const summary = "ORDER REQUEST — SANJIDA SETU FASHION\n\nName: " + v("name") + "\nPhone: " + v("phone") +
+    "\nArea: " + (area === "outside" ? "Outside Dhaka" : "Inside Dhaka") + "\nAddress: " + v("address") +
+    (v("note") ? "\nNote: " + v("note") : "") + "\n\nItems:\n" + lines +
+    "\n\nSubtotal: " + fmt(sub) + "\nDelivery: " + (ship === 0 ? "Free" : fmt(ship)) + "\nTotal: " + fmt(sub + ship) + "\nPayment: Cash on Delivery";
+  showResult(summary);
+});
+function showResult(summary) {
+  const wa = CONFIG.whatsapp ? "https://wa.me/" + CONFIG.whatsapp.replace(/\D/g, "") + "?text=" + encodeURIComponent(summary) : "";
+  $("#coBody").innerHTML = '<div class="result"><h3>Order Summary Ready</h3>' +
+    '<div class="notice"><strong>Demo only — your order has NOT been placed.</strong> This website does not submit or store orders. To place it, send the summary to the store yourself (WhatsApp button below, if enabled) or copy it and send it by any channel the store uses.</div>' +
+    '<pre id="sumText">'+esc(summary)+'</pre><div class="btn-row">' +
+    (wa ? '<a class="btn" href="'+wa+'" target="_blank" rel="noopener">Send via WhatsApp</a>' : '<span class="muted" style="font-size:.85rem;flex:1">WhatsApp sending is off. Add your number in CONFIG.whatsapp to enable it.</span>') +
+    '<button class="btn ghost" id="copyBtn" type="button">Copy Summary</button></div>' +
+    '<div class="btn-row"><button class="btn ghost" id="clearBtn" type="button">Clear Cart &amp; Close</button><button class="btn ghost" id="backBtn" type="button">Back to Edit</button></div></div>';
+}
+$("#coBody").addEventListener("click", e => {
+  if (e.target.closest("#copyBtn")) {
+    const t = $("#sumText").textContent;
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(() => toast("Summary copied"), () => fallbackCopy());
+    else fallbackCopy();
+  }
+  if (e.target.closest("#clearBtn")) { cart = []; saveCart(); renderCart(); closeOverlay($("#checkoutModal")); toast("Cart cleared"); }
+  if (e.target.closest("#backBtn")) drawCheckout();
+});
+function fallbackCopy() {
+  const r = document.createRange(); r.selectNodeContents($("#sumText"));
+  const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+  try { document.execCommand("copy"); toast("Summary copied"); } catch (e) { toast("Press and hold to copy the selected text"); }
+}
+
+/* ---------- Contact form (opens the visitor's email app) ---------- */
+$("#contactForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const f = e.target, n = f.cname.value.trim(), r = f.creach.value.trim(), m = f.cmsg.value.trim();
+  if (!n || !r || !m) { $("#contactErr").textContent = "Please fill in all fields."; return; }
+  $("#contactErr").textContent = "";
+  location.href = "mailto:" + CONFIG.email + "?subject=" + encodeURIComponent("Message from " + n) + "&body=" + encodeURIComponent(m + "\n\nName: " + n + "\nContact: " + r);
+});
+
+/* ---------- Bind CONFIG values to the page ---------- */
+(function bind() {
+  const map = {
+    phone: CONFIG.phoneDisplay, email: CONFIG.email, address: CONFIG.address, hours: CONFIG.hours,
+    deliveryTime: CONFIG.deliveryTime, returnDays: CONFIG.returnDays,
+    shipInside: fmt(CONFIG.shipping.inside), shipOutside: fmt(CONFIG.shipping.outside),
+    whatsappText: CONFIG.whatsapp ? "+" + CONFIG.whatsapp.replace(/\D/g, "") : "Add your WhatsApp number in CONFIG.whatsapp"
+  };
+  $$("[data-bind]").forEach(el => { if (map[el.dataset.bind] !== undefined) el.textContent = map[el.dataset.bind]; });
+  $$("[data-bind-href]").forEach(el => { el.href = el.dataset.bindHref === "tel" ? "tel:" + CONFIG.phoneTel : "mailto:" + CONFIG.email; });
+  const fr = $("[data-bind-free]");
+  fr.textContent = CONFIG.shipping.freeAbove > 0 ? "Free delivery on orders of " + fmt(CONFIG.shipping.freeAbove) + " or more." : "Delivery charges apply to all orders.";
+  /* Social links */
+  const soc = Object.entries(CONFIG.social).map(([k, u]) => '<a href="'+esc(u)+'"'+(u !== "#" ? ' target="_blank" rel="noopener"' : "")+'>'+esc(k)+'</a>');
+  if (CONFIG.whatsapp) soc.push('<a href="https://wa.me/'+CONFIG.whatsapp.replace(/\D/g, "")+'" target="_blank" rel="noopener">WhatsApp</a>');
+  $("#socials").innerHTML = soc.join("");
+  $("#year").textContent = new Date().getFullYear();
+  /* Hero art */
+  $("#heroArt").innerHTML = CONFIG.heroImage ? '<img src="'+esc(CONFIG.heroImage)+'" alt="SANJIDA SETU FASHION collection" data-cat="classic" data-hex="#141414" data-name="Abaya">' : art("embroidered", "#141414", "Embroidered abaya");
+})();
+
+/* ---------- Mobile menu ---------- */
+$("#menuBtn").addEventListener("click", () => { const o = $("#navLinks").classList.toggle("open"); $("#menuBtn").setAttribute("aria-expanded", o); });
+$$("#navLinks a").forEach(a => a.addEventListener("click", () => { $("#navLinks").classList.remove("open"); $("#menuBtn").setAttribute("aria-expanded", "false"); }));
+
+/* ---------- Init ---------- */
+renderChips(); renderGrid(); renderCart(); updateCount();
+if ("IntersectionObserver" in window) {
+  const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } }), { threshold: .12 });
+  $$(".reveal").forEach(el => io.observe(el));
+} else { $$(".reveal").forEach(el => el.classList.add("in")); }
+</script>
+</body>
+</html>
